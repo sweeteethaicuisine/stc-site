@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sweetee Thai Cuisine – Thai Restaurant in Cypress, CA</title>
+<meta name="description" content="Sweetee Thai Cuisine has served authentic, scratch-made Thai food in Cypress, CA since 1994. View our full menu, hours, and location on Valley View Street.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sweeteethaicypress.com/">
+<link rel="icon" href="/favicon.ico">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sweetee Thai Cuisine">
+<meta property="og:title" content="Sweetee Thai Cuisine – Thai Restaurant in Cypress, CA">
+<meta property="og:description" content="Authentic, scratch-made Thai food in Cypress, CA since 1994. View our full menu, hours, and location.">
+<meta property="og:url" content="https://sweeteethaicypress.com/">
+<meta property="og:image" content="https://sweeteethaicypress.com/logo.jpg">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sweetee Thai Cuisine – Thai Restaurant in Cypress, CA">
+<meta name="twitter:description" content="Authentic, scratch-made Thai food in Cypress, CA since 1994. View our full menu, hours, and location.">
+<meta name="twitter:image" content="https://sweeteethaicypress.com/logo.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ivory:      #f7f3ed;
+    --ink:        #1e1a15;
+    --terra:      #b85c38;
+    --terra-lt:   #d4704a;
+    --terra-dk:   #8a3d22;
+    --sage:       #5a6650;
+    --warm-mid:   #7a6a58;
+    --rule:       #e2d9cd;
+    --tag-bg:     #efe8df;
+    --header-bg:  #f0ebe3;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--ivory);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* ── HEADER ─────────────────────────────────────── */
+  .site-header {
+    background: var(--header-bg);
+    color: var(--ink);
+    padding: 52px 24px 44px;
+    text-align: center;
+    border-bottom: 3px solid var(--terra);
+  }
+
+  .site-header .eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--terra);
+    margin-bottom: 14px;
+  }
+
+  .site-header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 8vw, 4.8rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.0;
+    color: var(--ink);
+  }
+
+  .site-header h1 em {
+    font-style: italic;
+    color: var(--terra);
+  }
+
+  .header-rule {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px auto;
+    max-width: 300px;
+  }
+
+  .header-rule::before,
+  .header-rule::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--terra);
+    opacity: 0.4;
+  }
+
+  .header-rule .ornament {
+    color: var(--terra);
+    font-size: 16px;
+    line-height: 1;
+  }
+
+  .header-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 20px;
+    font-size: 13px;
+    color: var(--warm-mid);
+    line-height: 1.6;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .header-info a {
+    color: var(--warm-mid);
+    text-decoration: none;
+  }
+
+  .header-info a:hover { color: var(--terra); }
+  .header-info .sep { color: var(--rule); }
+
+  .header-intro {
+    max-width: 560px;
+    margin: 18px auto 0;
+    padding: 0 12px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--warm-mid);
+    text-align: center;
+  }
+
+  /* ── HOURS BAR ───────────────────────────────────── */
+  .hours-bar {
+    background: var(--terra);
+    color: #fff;
+    padding: 14px 20px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+  }
+
+  .hours-bar .hours-grid {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 20px;
+  }
+
+  .hours-bar strong { color: #fde8dc; font-weight: 600; }
+
+  /* ── NOTICE BANNER ───────────────────────────────── */
+  .notice-bar {
+    background: var(--tag-bg);
+    border-bottom: 1px solid var(--rule);
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--warm-mid);
+    font-style: italic;
+  }
+
+  /* ── NAV WRAPPER ─────────────────────────────────── */
+  .menu-nav-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--ink);
+    border-bottom: 2px solid var(--terra-dk);
+  }
+
+  /* fade on both edges to hint scrollability */
+  .menu-nav-wrap::before,
+  .menu-nav-wrap::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 32px;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .menu-nav-wrap::before {
+    left: 0;
+    background: linear-gradient(to left, transparent, var(--ink));
+  }
+
+  .menu-nav-wrap::after {
+    right: 0;
+    background: linear-gradient(to right, transparent, var(--ink));
+  }
+
+  .menu-nav {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+
+  .menu-nav::-webkit-scrollbar { display: none; }
+
+  .menu-nav ul {
+    display: inline-flex;
+    list-style: none;
+    padding: 0 16px;
+    gap: 0;
+    min-width: max-content;
+  }
+
+  .menu-nav li a {
+    display: block;
+    padding: 13px 12px;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #b0a898;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .menu-nav li a:hover,
+  .menu-nav li a:active {
+    color: var(--terra-lt);
+    border-bottom-color: var(--terra-lt);
+  }
+
+  .menu-nav li a.active {
+    color: #fff;
+    border-bottom-color: var(--terra);
+  }
+
+  /* ── SPICE NOTE ──────────────────────────────────── */
+  .spice-note {
+    text-align: center;
+    padding: 14px 20px;
+    font-size: 12px;
+    color: var(--warm-mid);
+    background: var(--ivory);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .spice-note .chili { color: var(--terra); }
+
+  /* ── MENU BODY ───────────────────────────────────── */
+  .menu-body {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 16px 60px;
+  }
+
+  /* ── SECTION ─────────────────────────────────────── */
+  .menu-section {
+    margin-top: 52px;
+  }
+
+  .section-header {
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 12px;
+  }
+
+  .section-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--terra);
+  }
+
+  .section-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+
+  .section-note {
+    font-size: 12px;
+    color: var(--warm-mid);
+    margin-top: 5px;
+    line-height: 1.5;
+  }
+
+  /* ── ITEM ────────────────────────────────────────── */
+  .item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 12px;
+    row-gap: 2px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .item:last-child { border-bottom: none; }
+
+  .item-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+
+  .item-name .spicy { color: var(--terra); font-size: 12px; }
+
+  .item-name .popular {
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: var(--terra);
+    color: #fff;
+    padding: 1px 6px;
+    border-radius: 2px;
+    font-weight: 500;
+    line-height: 1.8;
+  }
+
+  .item-name .veg {
+    font-size: 9px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: var(--sage);
+    color: #fff;
+    padding: 1px 6px;
+    border-radius: 2px;
+    font-weight: 500;
+    line-height: 1.8;
+  }
+
+  .item-desc {
+    font-size: 12.5px;
+    color: var(--warm-mid);
+    grid-column: 1;
+    grid-row: 2;
+    line-height: 1.5;
+  }
+
+  .item-price {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    align-self: start;
+    text-align: right;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--terra-dk);
+    white-space: nowrap;
+    padding-top: 1px;
+  }
+
+  .item-price.multi {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1px;
+    font-size: 12px;
+  }
+
+  .item-price.multi .price-row {
+    display: flex;
+    gap: 8px;
+  }
+
+  .item-price.multi .price-label {
+    font-size: 9px;
+    font-weight: 400;
+    color: var(--warm-mid);
+    letter-spacing: 0.06em;
+    margin-bottom: 2px;
+    text-transform: uppercase;
+  }
+
+  .item-price.cup-pot {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 12px;
+    gap: 2px;
+  }
+
+  .item-price.cup-pot .price-label {
+    font-size: 9px;
+    color: var(--warm-mid);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  /* ── CURRY NOTE ──────────────────────────────────── */
+  .curry-note {
+    background: var(--tag-bg);
+    border-left: 3px solid var(--terra);
+    padding: 10px 14px;
+    font-size: 12px;
+    color: var(--warm-mid);
+    margin-bottom: 16px;
+    border-radius: 0 4px 4px 0;
+  }
+
+  /* ── LUNCH NOTE ──────────────────────────────────── */
+  .lunch-note {
+    background: var(--tag-bg);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--terra);
+    padding: 12px 16px;
+    font-size: 12px;
+    color: var(--warm-mid);
+    margin-bottom: 20px;
+    line-height: 1.6;
+    border-radius: 0 0 4px 4px;
+  }
+
+  .lunch-note strong { color: var(--ink); font-weight: 500; }
+
+  /* ── FOOTER ─────────────────────────────────────── */
+  .site-footer {
+    background: var(--ink);
+    color: #7a7068;
+    text-align: center;
+    padding: 36px 20px;
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  .site-footer a { color: var(--terra-lt); text-decoration: none; }
+
+  @media (max-width: 480px) {
+    .item { column-gap: 8px; }
+    .item-name { font-size: 13.5px; }
+    .item-price { font-size: 13px; }
+    .item-price.multi { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <p class="eyebrow">Est. 1994 · Cypress, CA</p>
+  <h1><em>Sweetee</em> <em>Thai</em> Cuisine</h1>
+  <div class="header-rule">
+    <span class="ornament">✦</span>
+  </div>
+  <div class="header-info">
+    <span>10557 Valley View St, Cypress, CA 90630</span>
+    <span class="sep">·</span>
+    <span><a href="tel:+17148287371">(714) 828-7371</a> or <a href="tel:+17146421764">(714) 642-1764</a></span>
+  </div>
+  <p class="header-intro">Family-owned and independently operated since 1994, Sweetee Thai Cuisine serves scratch-made Thai food from our Valley View Street location in Cypress, California. This Cypress restaurant is independently owned and is not affiliated with Sweetee Thai Cafe in Artesia, which is now under different ownership.</p>
+</header>
+
+<!-- HOURS -->
+<div class="hours-bar">
+  <div class="hours-grid">
+    <span><strong>Mon–Thu</strong> 11am–3pm &amp; 4:30–9pm</span>
+    <span><strong>Friday</strong> 11am–3pm &amp; 4:30–9:30pm</span>
+    <span><strong>Saturday</strong> 11am–9:30pm</span>
+    <span><strong>Sunday</strong> 11am–9pm</span>
+  </div>
+</div>
+
+<!-- NOTICE -->
+<div class="notice-bar">
+  Prices are subject to change without notice. Gratuity added for parties of 6 or more.
+</div>
+
+<!-- STICKY NAV -->
+<div class="menu-nav-wrap">
+  <nav class="menu-nav" aria-label="Menu sections">
+    <ul>
+      <li><a href="#appetizers">Appetizers</a></li>
+      <li><a href="#soup">Soup</a></li>
+      <li><a href="#curry">Curry</a></li>
+      <li><a href="#salad">Salad</a></li>
+      <li><a href="#isaan">Isaan</a></li>
+      <li><a href="#main-event">Main Event</a></li>
+      <li><a href="#fish-seafood">Fish &amp; Seafood</a></li>
+      <li><a href="#serious-veggie">Serious Veggie</a></li>
+      <li><a href="#noodles">Noodles</a></li>
+      <li><a href="#rice">Rice</a></li>
+      <li><a href="#lunch">Lunch Specials</a></li>
+      <li><a href="#extras">Extras</a></li>
+      <li><a href="#sweet-treats">Desserts</a></li>
+      <li><a href="#beverages">Beverages</a></li>
+    </ul>
+  </nav>
+</div>
+
+<!-- SPICE NOTE -->
+<div class="spice-note">
+  <span class="chili">✶</span> = Spiciness available: Mild / Medium / Spicy / Very Spicy
+</div>
+
+<div class="menu-body">
+
+  <!-- APPETIZERS -->
+  <section class="menu-section" id="appetizers">
+    <div class="section-header">
+      <h2>Appetizers</h2>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Fried Wonton w/ Cream Cheese (5)</div>
+      <div class="item-desc">Cream cheese and avocado, served with Sweet N' Sour Sauce.</div>
+      <div class="item-price">$10.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Soft Shell Crabs (2)</div>
+      <div class="item-desc">Fried soft shell crabs. Served with Garlic Chili Sauce.</div>
+      <div class="item-price">$23.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Fresh Roll Shrimp (2)</div>
+      <div class="item-desc">Tofu, shrimp, imitation crab meat, glass noodle, basil, cucumber, lettuce, bean sprout, and carrot.</div>
+      <div class="item-price">$10.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Satay (3 pcs.)</div>
+      <div class="item-desc">Marinated skewered tender beef or white meat chicken. Grilled with coconut milk. Served with cucumber relish and peanut sauce.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken / Beef</div>
+        <div class="price-row"><span>$10.95</span><span>$12.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Siam Spring Rolls (4)</div>
+      <div class="item-desc">Silver noodles, chicken, cabbage, celery, taro, and carrots. Deep-fried to a golden brown.</div>
+      <div class="item-price">$9.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Southland Wontons (8)</div>
+      <div class="item-desc">Ground pork in deep-fried wonton shell.</div>
+      <div class="item-price">$8.50</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Steamed Dumplings (4)</div>
+      <div class="item-desc">Marinated ground shrimp and pork steamed. Served with house soy sauce.</div>
+      <div class="item-price">$9.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Golden Nugget Dumplings (7)</div>
+      <div class="item-desc">Seasoned ground chicken wrapped in dumpling skin, pan-fried. Served with Sweetee Thai's dark garlic sauce.</div>
+      <div class="item-price">$9.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Wingdings (2)</div>
+      <div class="item-desc">Chicken, onions, silver noodles, water chestnuts, and a medley of spices stuffed in a chicken wing, deep-fried. Served with Sweet & Sour and Chili-Garlic sauces.</div>
+      <div class="item-price">$19.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Golden Fried Medallion</div>
+      <div class="item-desc">Breaded calamari deep-fried to a golden brown. Served with Sweet & Sour and Chili-Garlic sauces.</div>
+      <div class="item-price">$13.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Terrific Shrimp (4)</div>
+      <div class="item-desc">Breaded battered shrimp, eggplant, and zucchini, deep-fried to a golden brown. Served with Sweet & Sour and Chili-Garlic sauces.</div>
+      <div class="item-price">$12.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Spiral (4)</div>
+      <div class="item-desc">Bacon-rolled skewered shrimp deep-fried. Served with Sweet & Sour and Chili-Garlic sauces.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Cozy Shrimp (4)</div>
+      <div class="item-desc">Egg roll skin-wrapped shrimp deep-fried. Served with sweet sauces for dipping.</div>
+      <div class="item-price">$14.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Exotic Fish Cakes (4)</div>
+      <div class="item-desc">Served with cucumber relish, sweet & sour sauce, and crushed peanut.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tofu Todd <span class="veg">Veg</span></div>
+      <div class="item-desc">Deep-fried and served with a sweet & sour sauce and crushed peanut.</div>
+      <div class="item-price">$11.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Sweetee Thai Goodies <span class="popular">Popular</span></div>
+      <div class="item-desc">Can't decide on one, have several! A combination of chicken and beef satay, spring rolls, fried wontons, fried wonton w/ cream cheese, and dumplings. Served with three house sauces: peanuts, sweet & sour, and cucumber relish.</div>
+      <div class="item-price">$29.95</div>
+    </div>
+  </section>
+
+  <!-- SOUP -->
+  <section class="menu-section" id="soup">
+    <div class="section-header">
+      <h2>Soup</h2>
+      <p class="section-note">Cup / Big Pot</p>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Tom Yum Goong <span class="spicy">✶</span> <span class="popular">Popular</span></div>
+      <div class="item-desc">Thailand's famous soup. Shrimp, mushrooms, lemongrass, green onion, kaffir lime leaves, chili, and galanga.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$11 / $18.95</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tom Yum Gai <span class="spicy">✶</span></div>
+      <div class="item-desc">Chicken, mushrooms, lemongrass, green onion, kaffir lime leaves, chili, and galanga.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$10 / $17.95</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tom Yum Vegetables <span class="spicy">✶</span> <span class="veg">Veg</span></div>
+      <div class="item-desc">A mixture of vegetables in hot & sour soup.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$10 / $17.95</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tom Ka Goong <span class="spicy">✶</span></div>
+      <div class="item-desc">Shrimp, coconut milk, cabbage, mushrooms, green onion, and galanga.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$12 / $20.95</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tom Ka Gai <span class="spicy">✶</span> <span class="popular">Popular</span></div>
+      <div class="item-desc">Chicken, coconut milk, cabbage, mushrooms, green onion, and galanga.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$11.95 / $19.95</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tom Ka Vegetables <span class="spicy">✶</span> <span class="veg">Veg</span></div>
+      <div class="item-desc">A mixture of vegetables in hot & sour coconut milk soup.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$11 / $18.95</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Andaman Sea Soup <span class="spicy">✶</span></div>
+      <div class="item-desc">Spicy, hot and sour soup loaded with squid, shrimp, scallop, mussels, imitation crab, ginger, and mushrooms.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$15.50 / $28</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Wor Wonton Soup</div>
+      <div class="item-desc">Wonton, chicken, shrimp, slices of barbeque pork, green onion, and baby bok choy.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$11 / $18.95</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Glass Noodles Soup</div>
+      <div class="item-desc">Silver noodles, mixed vegetables, mushrooms, and chicken.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$10 / $16.95</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tofu Soup <span class="veg">Veg</span></div>
+      <div class="item-desc">Tofu, mushrooms, and mixed vegetable in lovely soup.</div>
+      <div class="item-price cup-pot">
+        <div class="price-label">Cup / Big Pot</div>
+        <span>$10 / $16.95</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRY -->
+  <section class="menu-section" id="curry">
+    <div class="section-header">
+      <h2>Curry</h2>
+    </div>
+    <div class="curry-note">
+      Your choice of Chicken or Tofu $18.95 · Beef $20.95 · Shrimp $23 · Salmon $27. Rice sold separately.
+    </div>
+
+    <div class="item">
+      <div class="item-name">California Curry <span class="spicy">✶</span></div>
+      <div class="item-desc">Yellow curry paste, coconut milk, potato, and carrot. Chicken recommended.</div>
+      <div class="item-price">see above</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Jade Curry <span class="spicy">✶</span></div>
+      <div class="item-desc">Green coconut milk curry, bamboo shoots, zucchini, bell pepper, and basil.</div>
+      <div class="item-price">see above</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Ruby Curry <span class="spicy">✶</span></div>
+      <div class="item-desc">Red coconut milk curry, bamboo shoots, bell pepper, and basil.</div>
+      <div class="item-price">see above</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Massaman Curry <span class="spicy">✶</span></div>
+      <div class="item-desc">Thai style. Coconut milk, potato, peanuts, and onion.</div>
+      <div class="item-price">see above</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hot &amp; Sour Curry <span class="spicy">✶</span></div>
+      <div class="item-desc">Pineapple in mild coconut milk curry.</div>
+      <div class="item-price">see above</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Panang Curry <span class="spicy">✶</span> <span class="popular">Popular</span></div>
+      <div class="item-desc">Brown coconut milk curry, bell pepper, and basil.</div>
+      <div class="item-price">see above</div>
+    </div>
+  </section>
+
+  <!-- SALAD -->
+  <section class="menu-section" id="salad">
+    <div class="section-header">
+      <h2>Salad</h2>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Green Salad</div>
+      <div class="item-desc">Small house salad with honey mustard dressing.</div>
+      <div class="item-price">$10.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Soft Shell Crab Salad</div>
+      <div class="item-desc">Soft shell crabs with green apple sauce.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">The Outrageous Beef Salad <span class="spicy">✶</span> <span class="popular">Popular</span></div>
+      <div class="item-desc">Grilled beef, lettuce, onion, and carrot. Tossed in that crazy and spicy dressing.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Disco Shrimp (Pla Goong) <span class="spicy">✶</span></div>
+      <div class="item-desc">Dancing grilled shrimp with spring mix, lemongrass, carrot, green onion, lime juice, and chili paste.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Yum Yai <span class="spicy">✶</span> <span class="popular">Popular</span></div>
+      <div class="item-desc">Glass noodle salad with shrimps, chicken, and hard boiled egg, crushed peanuts with lime dressing.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Yum Apple</div>
+      <div class="item-desc">Green apple, carrot, and chicken satay. Served with peanut dressing.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Squid Salad <span class="spicy">✶</span></div>
+      <div class="item-desc">Fresh squid mixed with green onion, carrot, and celery. Tossed in lime dressing. Served with lettuce and spring mix.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Som Tum — Green Papaya Salad <span class="spicy">✶</span> <span class="popular">Popular</span></div>
+      <div class="item-desc">The most famous Thai salad! Green papaya, green bean, garlic, chili, cherry tomatoes, and carrot.</div>
+      <div class="item-price">$13.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Cucumber Salad <span class="spicy">✶</span></div>
+      <div class="item-desc">Shredded cucumber, carrot, and red onion. Tossed lightly with our spicy dressing.</div>
+      <div class="item-price">$12.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Grilled Chicken Salad</div>
+      <div class="item-desc">Lettuce, spring mix, carrot, cucumber, and tomato. Topped with grilled chicken or beef. Served with house-made honey mustard dressing.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken / Beef</div>
+        <div class="price-row"><span>$16.95</span><span>$18.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Thai Salad</div>
+      <div class="item-desc">Lettuce, spring mix, cucumber, tomato, tofu, hard-boiled egg, and peanut dressing.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+  </section>
+
+  <!-- ISAAN -->
+  <section class="menu-section" id="isaan">
+    <div class="section-header">
+      <h2>Isaan</h2>
+      <p class="section-note">Classic North-East Cuisine · Served with a side of Sticky Rice</p>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Nam Tok <span class="spicy">✶</span></div>
+      <div class="item-desc">Grilled beef with mixture of roasted rice, red onion, lime juice, and chili.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Thai Jerky Beef <span class="popular">Popular</span></div>
+      <div class="item-desc">Served with house-made spicy sauce.</div>
+      <div class="item-price">$17.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Crying Tiger <span class="spicy">✶</span></div>
+      <div class="item-desc">Grilled beef rib-eye steak cut into thin slices with chili-lime sauce.</div>
+      <div class="item-price">$27.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Larb <span class="spicy">✶</span></div>
+      <div class="item-desc">Chopped beef, chicken, or salmon. Mixed with perfect spices, onion, and lime sauce. Served on a bed of romaine lettuce.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken / Beef / Salmon</div>
+        <div class="price-row"><span>$16.95</span><span>$18.95</span><span>$26.95</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE MAIN EVENT -->
+  <section class="menu-section" id="main-event">
+    <div class="section-header">
+      <h2>The Main Event</h2>
+      <p class="section-note">Rice sold separately</p>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Charbroiled <span class="popular">Popular</span></div>
+      <div class="item-desc">Charbroiled with oriental sauce — ginger, garlic, and sesame.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken / Beef</div>
+        <div class="price-row"><span>$18.95</span><span>$20.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hot Stuff <span class="spicy">✶</span></div>
+      <div class="item-desc">Carrot, garlic, bell peppers, mushrooms, onions, and basil.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken/Pork / Beef</div>
+        <div class="price-row"><span>$18.95</span><span>$20.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Malay Veggies</div>
+      <div class="item-desc">Bean sprouts, broccoli, bamboo shoots, carrots, celery, mushrooms, and cabbage.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken/Pork / Beef</div>
+        <div class="price-row"><span>$18.95</span><span>$20.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Broccoli</div>
+      <div class="item-desc">Broccoli or Chinese broccoli, carrots, and garlic.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken/Pork / Beef</div>
+        <div class="price-row"><span>$18.95</span><span>$20.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Sizzling <span class="popular">Popular</span></div>
+      <div class="item-desc">Marinated meat stir in hot sesame sauce, served hot right from the pan.</div>
+      <div class="item-price multi">
+        <div class="price-label">Pork / Beef</div>
+        <div class="price-row"><span>$22</span><span>$24</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pad Prik <span class="spicy">✶</span></div>
+      <div class="item-desc">Choice of meat sautéed with mushrooms, onion, bamboo shoots, carrot, and bell peppers.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken/Pork / Beef</div>
+        <div class="price-row"><span>$18.95</span><span>$20.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Garlic</div>
+      <div class="item-desc">Garlic and peppers topped on bedded lettuce.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken/Pork / Beef</div>
+        <div class="price-row"><span>$19.95</span><span>$22.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Prik-King <span class="spicy">✶</span></div>
+      <div class="item-desc">Curry paste, French cut green beans, and kaffir lime leaves.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken/Pork / Beef</div>
+        <div class="price-row"><span>$19.95</span><span>$22.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Chinese Broccoli w/ Crispy Pork</div>
+      <div class="item-desc">Sautéed Chinese broccoli with crispy pork.</div>
+      <div class="item-price">$20.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Peanut Pleasure Chicken</div>
+      <div class="item-desc">Steamed broccoli or spinach and peanut sauce.</div>
+      <div class="item-price">$19.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Spicy Chicken or Tofu <span class="spicy">✶</span></div>
+      <div class="item-desc">Cashew nuts, green onion, and chili paste.</div>
+      <div class="item-price">$20.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Asparagus w/ Garlic Sauce</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken/Pork / Beef</div>
+        <div class="price-row"><span>$19.95</span><span>$21.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Orange Chicken <span class="spicy">✶</span></div>
+      <div class="item-desc">Crispy chicken in our orange sauce.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Sweetee Thai Barbeque Chicken</div>
+      <div class="item-desc">A half of an herb-marinated chicken charbroiled Thai-style. Served with Sweet & Sour Sauce.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pork Spareribs</div>
+      <div class="item-price">$21.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Nutty Chicken</div>
+      <div class="item-desc">Cashew nuts, bell peppers, onion, and water chestnuts.</div>
+      <div class="item-price">$19.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Crispy Pork Ka Prow <span class="spicy">✶</span></div>
+      <div class="item-desc">Crispy pork with chili, onions, bell peppers, and basil.</div>
+      <div class="item-price">$21.95</div>
+    </div>
+  </section>
+
+  <!-- SPECIAL DISH -->
+  <section class="menu-section" id="fish-seafood">
+    <div class="section-header">
+      <h2>Special Dishes &amp; Fish</h2>
+      <p class="section-note">Rice sold separately</p>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Choo-Chee Fish Fillet <span class="spicy">✶</span></div>
+      <div class="item-desc">Deep-fried fish fillet floating in curry sauce. Garnished with kaffir lime leaves, fried basil leaves, and bell peppers.</div>
+      <div class="item-price">$25.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Trout w/ Apple Relish</div>
+      <div class="item-desc">Lightly floured whole trout deep-fried. Served with green apple relish, red onion, and cashew nut.</div>
+      <div class="item-price">Market Price</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Three Flavored Fish Fillet (Pla Rad Prik)</div>
+      <div class="item-desc">Deep-fried fish fillet with garlic, bell pepper, and sauce.</div>
+      <div class="item-price">$23</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Fish w/ Lime-Garlic Sauce <span class="spicy">✶</span></div>
+      <div class="item-desc">Steamed fish fillet, chili, fresh lime, and garlic.</div>
+      <div class="item-price">$23.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pan Fried Salmon</div>
+      <div class="item-desc">Pan-fried salmon with a choice of lime-garlic or teriyaki sauce.</div>
+      <div class="item-price">$26.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Grilled Salmon <span class="spicy">✶</span></div>
+      <div class="item-desc">Grilled salmon served with a choice of lime-garlic or teriyaki sauce.</div>
+      <div class="item-price">$26</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Shrimp and Asparagus w/ Garlic</div>
+      <div class="item-price">$21.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hot Stuff Calamari <span class="spicy">✶</span></div>
+      <div class="item-desc">Squid, chili, carrot, basil, bell peppers, mushroom, and onions.</div>
+      <div class="item-price">$21.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Chao Nam Combo <span class="spicy">✶</span></div>
+      <div class="item-desc">Squid, scallops, shrimps, imitation crab, mussel, garlic, onions, green onions, bell peppers, chili paste, and basil.</div>
+      <div class="item-price">$28</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Garlic — Seafood</div>
+      <div class="item-desc">Garlic and pepper topped on bedded lettuce.</div>
+      <div class="item-price multi">
+        <div class="price-label">Shrimp / Scallop</div>
+        <div class="price-row"><span>$21.95</span><span>$25.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Malay Veggies — Seafood</div>
+      <div class="item-desc">Cabbage, broccoli, bamboo shoots, carrot, celery, mushrooms, and bean sprouts.</div>
+      <div class="item-price multi">
+        <div class="price-label">Shrimp / Scallop</div>
+        <div class="price-row"><span>$21.95</span><span>$25.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Eggplant — Seafood</div>
+      <div class="item-desc">Eggplant, onion, carrot, and mushrooms.</div>
+      <div class="item-price multi">
+        <div class="price-label">Shrimp / Scallop</div>
+        <div class="price-row"><span>$21.95</span><span>$25.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Snow Peas — Seafood</div>
+      <div class="item-desc">Snow peas, mushrooms, carrots, and bell peppers.</div>
+      <div class="item-price multi">
+        <div class="price-label">Shrimp / Scallop</div>
+        <div class="price-row"><span>$21.95</span><span>$25.95</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIOUS VEGGIE -->
+  <section class="menu-section" id="serious-veggie">
+    <div class="section-header">
+      <h2>Serious Veggie</h2>
+      <p class="section-note">Rice sold separately</p>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Snow Pea with Tofu <span class="veg">Veg</span></div>
+      <div class="item-desc">Snow pea, tofu, bell peppers, carrots, and mushroom.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Secret Garden Vegetables <span class="veg">Veg</span></div>
+      <div class="item-desc">A mixture of stir-fried vegetables with tofu.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Eggplant w/ Basil Leaves <span class="spicy">✶</span> <span class="veg">Veg</span></div>
+      <div class="item-desc">Carrot, mushrooms, onion, bell peppers, and basil.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hot Stuff Tofu <span class="spicy">✶</span> <span class="veg">Veg</span></div>
+      <div class="item-desc">Diced tofu stir-fried with chili, onion, mushrooms, and basil.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pan Vegetables w/ Basil Leaves <span class="spicy">✶</span> <span class="veg">Veg</span></div>
+      <div class="item-desc">Stir-fried mixed vegetables with spicy sauce.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pan Eggplant with Tofu <span class="veg">Veg</span></div>
+      <div class="item-desc">Stir-fried tofu and eggplant in special sauce.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pan Spinach in Bean Sauce <span class="veg">Veg</span></div>
+      <div class="item-desc">Spinach stir-fried with black bean sauce.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Three Flavored Tofu <span class="spicy">✶</span> <span class="veg">Veg</span></div>
+      <div class="item-desc">Deep-fried tofu, bell peppers, with sweet & sour sauce.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Asparagus with Garlic Sauce <span class="veg">Veg</span></div>
+      <div class="item-desc">Fresh sliced asparagus and carrot bedded on lettuce.</div>
+      <div class="item-price">$17.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Chinese Broccoli with Shiitake <span class="veg">Veg</span></div>
+      <div class="item-price">$19.95</div>
+    </div>
+  </section>
+
+  <!-- NOODLES -->
+  <section class="menu-section" id="noodles">
+    <div class="section-header">
+      <h2>Noodles</h2>
+      <p class="section-note">Each dish prepared with your choice of Chicken, Pork, or Tofu · Extra Meat +$4</p>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Thai Boat Noodle Soup <span class="spicy">✶</span> <span class="popular">Popular</span></div>
+      <div class="item-desc">Rice noodle broth with sliced beef, beef stew, beef ball, bean sprouts, Chinese broccoli, celery, and green onion.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tom Yum Goong Noodle Soup <span class="spicy">✶</span></div>
+      <div class="item-desc">Big flat rice noodle, shrimp, mushrooms, lemongrass, kaffir leaves, chili, galanga, green onion, and cilantro in our Tom Yum Soup.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Tom Yum Peanut Noodle Soup <span class="spicy">✶</span></div>
+      <div class="item-desc">Big flat noodle, chicken, shrimp, barbeque pork, ground pork, green onion, bean sprout, peanuts, and cilantro.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pad Thai Chicken and Shrimp <span class="popular">Popular</span></div>
+      <div class="item-desc">Thai spaghetti with a combination of chicken and shrimp. Noodle, egg, bean curd, bean sprouts, green onion, and chopped peanut. (Beef $18.95)</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Heaven's Noodle</div>
+      <div class="item-desc">Egg noodle with chicken, carrot, mushrooms, bamboo shoots, onion, and green onion. With our tasty Thai-style gravy.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Boundless Noodle</div>
+      <div class="item-desc">Flat noodle, Chinese broccoli, and brown gravy.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Crispy Rad Na</div>
+      <div class="item-desc">Crispy egg noodle with Chinese broccoli and brown gravy.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">The Valley View Street</div>
+      <div class="item-desc">Stir-fried flat rice noodle, green onion, egg, and bean sprouts.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Lampang Chow Mein</div>
+      <div class="item-desc">Egg noodle, bamboo shoots, celery, broccoli, carrots, and bean sprouts.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pad See Iw <span class="popular">Popular</span></div>
+      <div class="item-desc">Pan-fried rice noodle with Chinese broccoli, egg, and special Thai sauce.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hi-Ho Silver</div>
+      <div class="item-desc">Stir-fried silver noodle with egg, vegetables, onion, green onion, and tomatoes.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Spicy Monsoon Noodles <span class="spicy">✶</span></div>
+      <div class="item-desc">Pan-fried flat noodle, chili, onion, tomatoes, bell pepper, and basil.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Thai-Style Pasta <span class="spicy">✶</span></div>
+      <div class="item-desc">Spaghetti in a Thai style — chili paste, bell pepper, onion, and basil leaves.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Egg Noodle Chapo</div>
+      <div class="item-desc">BBQ pork, crispy pork, Chinese sausage, bok choy, cilantro, house sauce.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Kim Ee Noodles</div>
+      <div class="item-desc">Stir-fried short udon noodles, BBQ pork, green onions, egg, bean sprout.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Panang Curry Pasta <span class="spicy">✶</span></div>
+      <div class="item-desc">Spaghetti, salmon panang curry, bell peppers.</div>
+      <div class="item-price">$28</div>
+    </div>
+  </section>
+
+  <!-- RICE -->
+  <section class="menu-section" id="rice">
+    <div class="section-header">
+      <h2>Rice</h2>
+      <p class="section-note">Brown rice substitution +$2</p>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Peasant's Pleasure <span class="popular">Popular</span></div>
+      <div class="item-desc">Choice of beef, chicken, or pork stir-fried with jasmine rice, onion, green onions, and egg.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken / Beef</div>
+        <div class="price-row"><span>$14.95</span><span>$16.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Spicy Fried Rice <span class="spicy">✶</span> <span class="popular">Popular</span></div>
+      <div class="item-desc">5-alarm fried rice with choice of beef, chicken, tofu, or pork. Chili, garlic, bell pepper, onion, and basil leaves. (Shrimp add $2)</div>
+      <div class="item-price multi">
+        <div class="price-label">Chicken / Beef</div>
+        <div class="price-row"><span>$15.95</span><span>$17.95</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Heavenly Combo Fried Rice <span class="popular">Popular</span></div>
+      <div class="item-desc">Shrimp, chicken, beef, onion, green onion, and egg.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Green House Fried Rice <span class="veg">Veg</span></div>
+      <div class="item-desc">Fried rice with egg, tofu, and vegetables.</div>
+      <div class="item-price">$14.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Barbeque Pork Fried Rice</div>
+      <div class="item-desc">Fried rice with barbeque pork, egg, and onion.</div>
+      <div class="item-price">$15.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pineapple Fried Rice <span class="popular">Popular</span></div>
+      <div class="item-desc">Shrimp, chicken, Thai sausage, raisin, green onion, cashew nuts, onion, egg, and pineapple.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Curry Fried Rice</div>
+      <div class="item-desc">Fried rice with chicken, shrimp, egg, green bean, tomatoes, onion, and scallions. Spiced with curry powder and cucumber relish.</div>
+      <div class="item-price">$18.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hat Sai Fried Rice — Seafood</div>
+      <div class="item-desc">Fried rice with scallop, mussels, shrimp, calamari, imitation crab, onion, scallion, and egg.</div>
+      <div class="item-price">$27.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Cha-Lay Fried Rice</div>
+      <div class="item-desc">Crab meat or shrimp. Jasmine rice, onion, scallion, and egg.</div>
+      <div class="item-price multi">
+        <div class="price-label">Shrimp / Crab / Both</div>
+        <div class="price-row"><span>$19</span><span>$23</span><span>$25</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Southern Sea Fried Rice <span class="spicy">✶</span></div>
+      <div class="item-desc">Fried rice with sweet chili paste, green bean, shrimp, and squid.</div>
+      <div class="item-price">$21.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Thai Style Chicken Over Rice <span class="spicy">✶</span></div>
+      <div class="item-desc">Ground chicken, chili, garlic, basil, and steamed rice. Served with fried egg on top.</div>
+      <div class="item-price">$17.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hainan Chicken</div>
+      <div class="item-desc">Steamed boneless chicken slices served over Hainan rice with garlic-ginger sauce. Soup served.</div>
+      <div class="item-price">$16.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Plain White Steamed Rice</div>
+      <div class="item-price multi">
+        <div class="price-label">Single / Big</div>
+        <div class="price-row"><span>$3</span><span>$10</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">The Natural — Steamed Brown Rice</div>
+      <div class="item-price">$4</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Sticky Rice</div>
+      <div class="item-price">$3.50</div>
+    </div>
+  </section>
+
+  <!-- LUNCH SPECIALS -->
+  <section class="menu-section" id="lunch">
+    <div class="section-header">
+      <h2>Lunch Specials</h2>
+      <p class="section-note">Monday–Friday · 11am–3pm</p>
+    </div>
+
+    <div class="lunch-note">
+      <strong>Served with salad</strong> (honey mustard dressing) and your choice of steamed or fried rice.<br>
+      No substitutions on lunch specials. Extra: Salad $2 · Meat $3 · Tofu $3 · Noodles $3 · Rice $3.<br>
+      Small Wonton Soup $3 (dine in only).
+    </div>
+
+    <div class="item">
+      <div class="item-name">Broccoli</div>
+      <div class="item-desc">Broccoli and carrots stir-fried in oyster sauce.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$18</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Garlic</div>
+      <div class="item-desc">Stir-fried with garlic sauce, bedded on lettuce.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$18</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hot Stuff <span class="spicy">✶</span></div>
+      <div class="item-desc">Onions, mushrooms, chili, basil, and carrots stir-fried.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$18</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Hot Stuff Eggplant <span class="spicy">✶</span></div>
+      <div class="item-desc">Onions, mushrooms, chili, and carrots stir-fried.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$18</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Malay Veggies</div>
+      <div class="item-desc">Cabbage, mushrooms, bean sprouts, broccoli, celery, bamboo shoots, and carrots.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$18</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Nutty <span class="spicy">✶</span></div>
+      <div class="item-desc">Peanut, bell peppers, onions, water chestnuts, and roasted chili.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$16</span><span>$18</span><span>$19</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Ginger Semeng</div>
+      <div class="item-desc">Mushroom, onion, celery, fresh ginger, bell peppers, and carrot.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$18</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Chow Mein</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$18</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Pad Thai <span class="popular">Popular</span></div>
+      <div class="item-desc">Rice noodles, green onion, bean sprouts, and egg.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Pork/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$18</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Jade Curry <span class="spicy">✶</span></div>
+      <div class="item-desc">Zucchini, bell pepper, and bamboo shoots.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$14</span><span>$15</span><span>$16</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">California Curry <span class="spicy">✶</span></div>
+      <div class="item-desc">Potato and carrot.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$14</span><span>$15</span><span>$16</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Panang Curry <span class="spicy">✶</span></div>
+      <div class="item-desc">Zucchini and basil.</div>
+      <div class="item-price multi">
+        <div class="price-label">Chk/Tofu / Beef / Shrimp</div>
+        <div class="price-row"><span>$15</span><span>$16</span><span>$17</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Orange Chicken <span class="spicy">✶</span></div>
+      <div class="item-desc">Crispy chicken in house-made sauce.</div>
+      <div class="item-price">$14</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Charbroiled Chicken</div>
+      <div class="item-desc">Sliced grilled boneless chicken bedded on lettuce.</div>
+      <div class="item-price">$14</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Three Flavored Fish Fillet <span class="spicy">✶</span></div>
+      <div class="item-desc">Deep-fried fish, bell peppers, carrots, onions, and chili.</div>
+      <div class="item-price">$18</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Seafood w/ Chili Sauce <span class="spicy">✶</span></div>
+      <div class="item-desc">Seafood delights! Shrimp, mussels, squid, imitation crab, scallop, and chili paste.</div>
+      <div class="item-price">$19.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Grilled Salmon <span class="spicy">✶</span></div>
+      <div class="item-desc">Grilled salmon served with a choice of lime-garlic or teriyaki sauce.</div>
+      <div class="item-price">$26</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Spicy Chicken or Tofu <span class="spicy">✶</span></div>
+      <div class="item-desc">Chicken slices flavored with chili paste, onion, and cashew nuts. Tofu option available.</div>
+      <div class="item-price">$15</div>
+    </div>
+  </section>
+
+  <!-- EXTRAS -->
+  <section class="menu-section" id="extras">
+    <div class="section-header">
+      <h2>Extras</h2>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Any Sauce &amp; Dressing</div>
+      <div class="item-desc">Hot sauce, dipping sauce, peanut sauce, salad dressing (honey mustard or Thai vinaigrette).</div>
+      <div class="item-price multi">
+        <div class="price-label">1 oz / 8 oz / 16 oz</div>
+        <div class="price-row"><span>$1</span><span>$7</span><span>$10</span></div>
+      </div>
+    </div>
+    <div class="item"><div class="item-name">Shrimp (one each)</div><div class="item-price">$1</div></div>
+    <div class="item"><div class="item-name">Egg</div><div class="item-price">$2</div></div>
+    <div class="item"><div class="item-name">Fried Egg</div><div class="item-price">$3</div></div>
+    <div class="item"><div class="item-name">Chicken / Pork / Tofu</div><div class="item-price">$3</div></div>
+    <div class="item">
+      <div class="item-name">Noodles</div>
+      <div class="item-desc">When you order a noodle dish only.</div>
+      <div class="item-price">$3</div>
+    </div>
+    <div class="item"><div class="item-name">Beef</div><div class="item-price">$4</div></div>
+    <div class="item"><div class="item-name">Barbeque Pork</div><div class="item-price">$4</div></div>
+    <div class="item"><div class="item-name">Pasta</div><div class="item-price">$4</div></div>
+    <div class="item"><div class="item-name">Vegetables</div><div class="item-price">$4</div></div>
+    <div class="item"><div class="item-name">Crispy Pork</div><div class="item-price">$5</div></div>
+    <div class="item"><div class="item-name">Seafood</div><div class="item-price">$8</div></div>
+    <div class="item"><div class="item-name">Steamed Vegetables</div><div class="item-price">$10</div></div>
+  </section>
+
+  <!-- SWEET TREATS / DESSERTS -->
+  <section class="menu-section" id="sweet-treats">
+    <div class="section-header">
+      <h2>Sweet Treats</h2>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Ice Cream</div>
+      <div class="item-desc">Green Tea / Vanilla / Chocolate</div>
+      <div class="item-price">$7.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Fried Banana (5) w/ Ice Cream</div>
+      <div class="item-price">$13.95</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Fried Banana (6)</div>
+      <div class="item-desc">Served with powdered sugar.</div>
+      <div class="item-price">$8</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Mango w/ Sticky Rice <span class="popular">Popular</span></div>
+      <div class="item-desc">Fresh mango served alongside sticky rice mixed with sweet coconut milk. (Seasonal)</div>
+      <div class="item-price">$10.95</div>
+    </div>
+  </section>
+
+  <!-- BEVERAGES -->
+  <section class="menu-section" id="beverages">
+    <div class="section-header">
+      <h2>Beverages</h2>
+    </div>
+
+    <div class="item">
+      <div class="item-name">Thai Iced Tea <span class="popular">Popular</span></div>
+      <div class="item-desc">Non-refillable.</div>
+      <div class="item-price multi">
+        <div class="price-label">Small / Large</div>
+        <div class="price-row"><span>$4</span><span>$7.50</span></div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-name">Thai Iced Coffee <span class="popular">Popular</span></div>
+      <div class="item-desc">Non-refillable.</div>
+      <div class="item-price multi">
+        <div class="price-label">Small / Large</div>
+        <div class="price-row"><span>$4</span><span>$7.50</span></div>
+      </div>
+    </div>
+    <div class="item"><div class="item-name">Fresh Coconut Juice</div><div class="item-price">$7</div></div>
+    <div class="item">
+      <div class="item-name">Bottomless Fountain</div>
+      <div class="item-desc">Coke / Diet Coke / Sprite / Orange Soda / Fruit Punch / Lemonade</div>
+      <div class="item-price">$4.50</div>
+    </div>
+    <div class="item"><div class="item-name">Iced Green Tea</div><div class="item-price">$4.50</div></div>
+    <div class="item"><div class="item-name">Lipton Iced Tea</div><div class="item-price">$4.50</div></div>
+    <div class="item"><div class="item-name">Hot Tea — Jasmine or Green</div><div class="item-price">$4</div></div>
+    <div class="item"><div class="item-name">Hot Coffee — Regular or Decaf</div><div class="item-price">$4</div></div>
+    <div class="item"><div class="item-name">Bottled Water</div><div class="item-price">$2.75</div></div>
+    <div class="item"><div class="item-name">Perrier</div><div class="item-price">$4</div></div>
+  </section>
+
+</div><!-- /.menu-body -->
+
+<footer class="site-footer">
+  <p>Prices are subject to change without notice.</p>
+  <p>Gratuity will automatically be added to parties of 6 or more.</p>
+  <br>
+  <p>
+    <a href="tel:+17148287371">(714) 828-7371</a> or <a href="tel:+17146421764">(714) 642-1764</a>
+  </p>
+  <p style="margin-top:12px;font-size:11px;color:#3a342c;">© Sweetee Thai Cuisine · 10557 Valley View St, Cypress, CA 90630</p>
+</footer>
+
+<script>
+  (function () {
+    const navLinks = document.querySelectorAll('.menu-nav li a');
+    const sections = document.querySelectorAll('.menu-section');
+    const nav = document.querySelector('.menu-nav');
+
+    const linkMap = {};
+    navLinks.forEach(link => {
+      const id = link.getAttribute('href').replace('#', '');
+      linkMap[id] = link;
+    });
+
+    let current = null;
+    let scrolling = false;
+    let scrollTimer = null;
+
+    function setActive(id) {
+      if (current === id) return;
+      current = id;
+      navLinks.forEach(l => l.classList.remove('active'));
+      const activeLink = linkMap[id];
+      if (activeLink) {
+        activeLink.classList.add('active');
+        const linkLeft = activeLink.offsetLeft;
+        const linkWidth = activeLink.offsetWidth;
+        const navWidth = nav.offsetWidth;
+        nav.scrollTo({
+          left: linkLeft - navWidth / 2 + linkWidth / 2,
+          behavior: 'smooth'
+        });
+      }
+    }
+
+    // When user taps a nav link, lock observer briefly until scroll settles
+    navLinks.forEach(link => {
+      link.addEventListener('click', function () {
+        const id = this.getAttribute('href').replace('#', '');
+        setActive(id);
+        scrolling = true;
+        clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(() => { scrolling = false; }, 800);
+      });
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      if (scrolling) return;
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          setActive(entry.target.id);
+        }
+      });
+    }, {
+      rootMargin: '-20% 0px -70% 0px',
+      threshold: 0
+    });
+
+    sections.forEach(section => observer.observe(section));
+  })();
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","@id":"https://sweeteethaicypress.com/#restaurant","name":"Sweetee Thai Cuisine","alternateName":"Sweetee Thai Cuisine - Cypress","description":"Sweetee Thai Cuisine is an independently owned Thai restaurant in Cypress, California, serving authentic Thai dishes since 1994. This Cypress, CA location is a separate, independently owned restaurant and is not affiliated with Sweetee Thai Cafe in Artesia, CA, which is under different ownership.","url":"https://sweeteethaicypress.com/","image":"https://sweeteethaicypress.com/logo.jpg","logo":"https://sweeteethaicypress.com/logo.jpg","telephone":["+17148287371","+17146421764"],"priceRange":"$$","servesCuisine":["Thai","Asian"],"foundingDate":"1994","address":{"@type":"PostalAddress","streetAddress":"10557 Valley View St","addressLocality":"Cypress","addressRegion":"CA","postalCode":"90630","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":33.809358,"longitude":-118.028569},"sameAs":["https://www.yelp.com/biz/sweetee-thai-cuisine-cypress","https://www.instagram.com/sweetee.thai.cuisine"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"16:30","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"11:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"16:30","closes":"21:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"11:00","closes":"21:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"11:00","closes":"21:00"}],"hasMenu":{"@type":"Menu","name":"Sweetee Thai Cuisine Menu","url":"https://sweeteethaicypress.com/#menu","hasMenuSection":[{"@type":"MenuSection","name":"Appetizers","url":"https://sweeteethaicypress.com/#appetizers","hasMenuItem":[{"@type":"MenuItem","name":"Fried Wonton w/ Cream Cheese (5)","description":"Cream cheese and avocado, served with Sweet N' Sour Sauce.","offers":{"@type":"Offer","price":"10.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Soft Shell Crabs (2)","description":"Fried soft shell crabs. Served with Garlic Chili Sauce.","offers":{"@type":"Offer","price":"23.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Fresh Roll Shrimp (2)","description":"Tofu, shrimp, imitation crab meat, glass noodle, basil, cucumber, lettuce, bean sprout, and carrot.","offers":{"@type":"Offer","price":"10.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Satay (3 pcs.)","description":"Marinated skewered tender beef or white meat chicken. Grilled with coconut milk. Served with cucumber relish and peanut sauce.","offers":[{"@type":"Offer","name":"Chicken","price":"10.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"12.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Siam Spring Rolls (4)","description":"Silver noodles, chicken, cabbage, celery, taro, and carrots. Deep-fried to a golden brown.","offers":{"@type":"Offer","price":"9.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Southland Wontons (8)","description":"Ground pork in deep-fried wonton shell.","offers":{"@type":"Offer","price":"8.50","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Steamed Dumplings (4)","description":"Marinated ground shrimp and pork steamed. Served with house soy sauce.","offers":{"@type":"Offer","price":"9.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Golden Nugget Dumplings (7)","description":"Seasoned ground chicken wrapped in dumpling skin, pan-fried. Served with Sweetee Thai's dark garlic sauce.","offers":{"@type":"Offer","price":"9.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Wingdings (2)","description":"Chicken, onions, silver noodles, water chestnuts, and a medley of spices stuffed in a chicken wing, deep-fried. Served with Sweet & Sour and Chili-Garlic sauces.","offers":{"@type":"Offer","price":"19.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Golden Fried Medallion","description":"Breaded calamari deep-fried to a golden brown. Served with Sweet & Sour and Chili-Garlic sauces.","offers":{"@type":"Offer","price":"13.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Terrific Shrimp (4)","description":"Breaded battered shrimp, eggplant, and zucchini, deep-fried to a golden brown. Served with Sweet & Sour and Chili-Garlic sauces.","offers":{"@type":"Offer","price":"12.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Spiral (4)","description":"Bacon-rolled skewered shrimp deep-fried. Served with Sweet & Sour and Chili-Garlic sauces.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Cozy Shrimp (4)","description":"Egg roll skin-wrapped shrimp deep-fried. Served with sweet sauces for dipping.","offers":{"@type":"Offer","price":"14.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Exotic Fish Cakes (4)","description":"Served with cucumber relish, sweet & sour sauce, and crushed peanut.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Tofu Todd","description":"Deep-fried and served with a sweet & sour sauce and crushed peanut.","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":{"@type":"Offer","price":"11.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Sweetee Thai Goodies","description":"Can't decide on one, have several! A combination of chicken and beef satay, spring rolls, fried wontons, fried wonton w/ cream cheese, and dumplings. Served with three house sauces: peanuts, sweet & sour, and cucumber relish.","keywords":"Popular","offers":{"@type":"Offer","price":"29.95","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Soup","url":"https://sweeteethaicypress.com/#soup","hasMenuItem":[{"@type":"MenuItem","name":"Tom Yum Goong","description":"Thailand's famous soup. Shrimp, mushrooms, lemongrass, green onion, kaffir lime leaves, chili, and galanga.","keywords":"Spicy, Popular","offers":[{"@type":"Offer","name":"Cup","price":"11","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"18.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Tom Yum Gai","description":"Chicken, mushrooms, lemongrass, green onion, kaffir lime leaves, chili, and galanga.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Cup","price":"10","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"17.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Tom Yum Vegetables","description":"A mixture of vegetables in hot & sour soup.","suitableForDiet":["https://schema.org/VegetarianDiet"],"keywords":"Spicy","offers":[{"@type":"Offer","name":"Cup","price":"10","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"17.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Tom Ka Goong","description":"Shrimp, coconut milk, cabbage, mushrooms, green onion, and galanga.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Cup","price":"12","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"20.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Tom Ka Gai","description":"Chicken, coconut milk, cabbage, mushrooms, green onion, and galanga.","keywords":"Spicy, Popular","offers":[{"@type":"Offer","name":"Cup","price":"11.95","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"19.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Tom Ka Vegetables","description":"A mixture of vegetables in hot & sour coconut milk soup.","suitableForDiet":["https://schema.org/VegetarianDiet"],"keywords":"Spicy","offers":[{"@type":"Offer","name":"Cup","price":"11","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"18.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Andaman Sea Soup","description":"Spicy, hot and sour soup loaded with squid, shrimp, scallop, mussels, imitation crab, ginger, and mushrooms.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Cup","price":"15.50","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"28","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Wor Wonton Soup","description":"Wonton, chicken, shrimp, slices of barbeque pork, green onion, and baby bok choy.","offers":[{"@type":"Offer","name":"Cup","price":"11","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"18.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Glass Noodles Soup","description":"Silver noodles, mixed vegetables, mushrooms, and chicken.","offers":[{"@type":"Offer","name":"Cup","price":"10","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"16.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Tofu Soup","description":"Tofu, mushrooms, and mixed vegetable in lovely soup.","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":[{"@type":"Offer","name":"Cup","price":"10","priceCurrency":"USD"},{"@type":"Offer","name":"Big Pot","price":"16.95","priceCurrency":"USD"}]}]},{"@type":"MenuSection","name":"Curry","url":"https://sweeteethaicypress.com/#curry","hasMenuItem":[{"@type":"MenuItem","name":"California Curry","description":"Yellow curry paste, coconut milk, potato, and carrot. Chicken recommended.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Your choice of Chicken or Tofu","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"23","priceCurrency":"USD"},{"@type":"Offer","name":"Salmon","price":"27.","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Jade Curry","description":"Green coconut milk curry, bamboo shoots, zucchini, bell pepper, and basil.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Your choice of Chicken or Tofu","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"23","priceCurrency":"USD"},{"@type":"Offer","name":"Salmon","price":"27.","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Ruby Curry","description":"Red coconut milk curry, bamboo shoots, bell pepper, and basil.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Your choice of Chicken or Tofu","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"23","priceCurrency":"USD"},{"@type":"Offer","name":"Salmon","price":"27.","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Massaman Curry","description":"Thai style. Coconut milk, potato, peanuts, and onion.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Your choice of Chicken or Tofu","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"23","priceCurrency":"USD"},{"@type":"Offer","name":"Salmon","price":"27.","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Hot & Sour Curry","description":"Pineapple in mild coconut milk curry.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Your choice of Chicken or Tofu","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"23","priceCurrency":"USD"},{"@type":"Offer","name":"Salmon","price":"27.","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Panang Curry","description":"Brown coconut milk curry, bell pepper, and basil.","keywords":"Spicy, Popular","offers":[{"@type":"Offer","name":"Your choice of Chicken or Tofu","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"23","priceCurrency":"USD"},{"@type":"Offer","name":"Salmon","price":"27.","priceCurrency":"USD"}]}]},{"@type":"MenuSection","name":"Salad","url":"https://sweeteethaicypress.com/#salad","hasMenuItem":[{"@type":"MenuItem","name":"Green Salad","description":"Small house salad with honey mustard dressing.","offers":{"@type":"Offer","price":"10.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Soft Shell Crab Salad","description":"Soft shell crabs with green apple sauce.","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"The Outrageous Beef Salad","description":"Grilled beef, lettuce, onion, and carrot. Tossed in that crazy and spicy dressing.","keywords":"Spicy, Popular","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Disco Shrimp (Pla Goong)","description":"Dancing grilled shrimp with spring mix, lemongrass, carrot, green onion, lime juice, and chili paste.","keywords":"Spicy","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Yum Yai","description":"Glass noodle salad with shrimps, chicken, and hard boiled egg, crushed peanuts with lime dressing.","keywords":"Spicy, Popular","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Yum Apple","description":"Green apple, carrot, and chicken satay. Served with peanut dressing.","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Squid Salad","description":"Fresh squid mixed with green onion, carrot, and celery. Tossed in lime dressing. Served with lettuce and spring mix.","keywords":"Spicy","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Som Tum — Green Papaya Salad","description":"The most famous Thai salad! Green papaya, green bean, garlic, chili, cherry tomatoes, and carrot.","keywords":"Spicy, Popular","offers":{"@type":"Offer","price":"13.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Cucumber Salad","description":"Shredded cucumber, carrot, and red onion. Tossed lightly with our spicy dressing.","keywords":"Spicy","offers":{"@type":"Offer","price":"12.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Grilled Chicken Salad","description":"Lettuce, spring mix, carrot, cucumber, and tomato. Topped with grilled chicken or beef. Served with house-made honey mustard dressing.","offers":[{"@type":"Offer","name":"Chicken","price":"16.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"18.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Thai Salad","description":"Lettuce, spring mix, cucumber, tomato, tofu, hard-boiled egg, and peanut dressing.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Isaan","url":"https://sweeteethaicypress.com/#isaan","hasMenuItem":[{"@type":"MenuItem","name":"Nam Tok","description":"Grilled beef with mixture of roasted rice, red onion, lime juice, and chili.","keywords":"Spicy","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Thai Jerky Beef","description":"Served with house-made spicy sauce.","keywords":"Popular","offers":{"@type":"Offer","price":"17.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Crying Tiger","description":"Grilled beef rib-eye steak cut into thin slices with chili-lime sauce.","keywords":"Spicy","offers":{"@type":"Offer","price":"27.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Larb","description":"Chopped beef, chicken, or salmon. Mixed with perfect spices, onion, and lime sauce. Served on a bed of romaine lettuce.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chicken","price":"16.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Salmon","price":"26.95","priceCurrency":"USD"}]}]},{"@type":"MenuSection","name":"The Main Event","url":"https://sweeteethaicypress.com/#main-event","hasMenuItem":[{"@type":"MenuItem","name":"Charbroiled","description":"Charbroiled with oriental sauce — ginger, garlic, and sesame.","keywords":"Popular","offers":[{"@type":"Offer","name":"Chicken","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Hot Stuff","description":"Carrot, garlic, bell peppers, mushrooms, onions, and basil.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chicken/Pork","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Malay Veggies","description":"Bean sprouts, broccoli, bamboo shoots, carrots, celery, mushrooms, and cabbage.","offers":[{"@type":"Offer","name":"Chicken/Pork","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Broccoli","description":"Broccoli or Chinese broccoli, carrots, and garlic.","offers":[{"@type":"Offer","name":"Chicken/Pork","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Sizzling","description":"Marinated meat stir in hot sesame sauce, served hot right from the pan.","keywords":"Popular","offers":[{"@type":"Offer","name":"Pork","price":"22","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"24","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Pad Prik","description":"Choice of meat sautéed with mushrooms, onion, bamboo shoots, carrot, and bell peppers.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chicken/Pork","price":"18.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"20.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Garlic","description":"Garlic and peppers topped on bedded lettuce.","offers":[{"@type":"Offer","name":"Chicken/Pork","price":"19.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"22.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Prik-King","description":"Curry paste, French cut green beans, and kaffir lime leaves.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chicken/Pork","price":"19.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"22.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Chinese Broccoli w/ Crispy Pork","description":"Sautéed Chinese broccoli with crispy pork.","offers":{"@type":"Offer","price":"20.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Peanut Pleasure Chicken","description":"Steamed broccoli or spinach and peanut sauce.","offers":{"@type":"Offer","price":"19.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Spicy Chicken or Tofu","description":"Cashew nuts, green onion, and chili paste.","keywords":"Spicy","offers":{"@type":"Offer","price":"20.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Asparagus w/ Garlic Sauce","offers":[{"@type":"Offer","name":"Chicken/Pork","price":"19.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"21.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Orange Chicken","description":"Crispy chicken in our orange sauce.","keywords":"Spicy","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Sweetee Thai Barbeque Chicken","description":"A half of an herb-marinated chicken charbroiled Thai-style. Served with Sweet & Sour Sauce.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pork Spareribs","offers":{"@type":"Offer","price":"21.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Nutty Chicken","description":"Cashew nuts, bell peppers, onion, and water chestnuts.","offers":{"@type":"Offer","price":"19.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Crispy Pork Ka Prow","description":"Crispy pork with chili, onions, bell peppers, and basil.","keywords":"Spicy","offers":{"@type":"Offer","price":"21.95","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Special Dishes & Fish","url":"https://sweeteethaicypress.com/#fish-seafood","hasMenuItem":[{"@type":"MenuItem","name":"Choo-Chee Fish Fillet","description":"Deep-fried fish fillet floating in curry sauce. Garnished with kaffir lime leaves, fried basil leaves, and bell peppers.","keywords":"Spicy","offers":{"@type":"Offer","price":"25.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Trout w/ Apple Relish","description":"Lightly floured whole trout deep-fried. Served with green apple relish, red onion, and cashew nut.","offers":{"@type":"Offer","description":"Market price — varies by availability, please call to confirm"}},{"@type":"MenuItem","name":"Three Flavored Fish Fillet (Pla Rad Prik)","description":"Deep-fried fish fillet with garlic, bell pepper, and sauce.","offers":{"@type":"Offer","price":"23","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Fish w/ Lime-Garlic Sauce","description":"Steamed fish fillet, chili, fresh lime, and garlic.","keywords":"Spicy","offers":{"@type":"Offer","price":"23.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pan Fried Salmon","description":"Pan-fried salmon with a choice of lime-garlic or teriyaki sauce.","offers":{"@type":"Offer","price":"26.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Grilled Salmon","description":"Grilled salmon served with a choice of lime-garlic or teriyaki sauce.","keywords":"Spicy","offers":{"@type":"Offer","price":"26","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Shrimp and Asparagus w/ Garlic","offers":{"@type":"Offer","price":"21.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Hot Stuff Calamari","description":"Squid, chili, carrot, basil, bell peppers, mushroom, and onions.","keywords":"Spicy","offers":{"@type":"Offer","price":"21.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Chao Nam Combo","description":"Squid, scallops, shrimps, imitation crab, mussel, garlic, onions, green onions, bell peppers, chili paste, and basil.","keywords":"Spicy","offers":{"@type":"Offer","price":"28","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Garlic — Seafood","description":"Garlic and pepper topped on bedded lettuce.","offers":[{"@type":"Offer","name":"Shrimp","price":"21.95","priceCurrency":"USD"},{"@type":"Offer","name":"Scallop","price":"25.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Malay Veggies — Seafood","description":"Cabbage, broccoli, bamboo shoots, carrot, celery, mushrooms, and bean sprouts.","offers":[{"@type":"Offer","name":"Shrimp","price":"21.95","priceCurrency":"USD"},{"@type":"Offer","name":"Scallop","price":"25.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Eggplant — Seafood","description":"Eggplant, onion, carrot, and mushrooms.","offers":[{"@type":"Offer","name":"Shrimp","price":"21.95","priceCurrency":"USD"},{"@type":"Offer","name":"Scallop","price":"25.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Snow Peas — Seafood","description":"Snow peas, mushrooms, carrots, and bell peppers.","offers":[{"@type":"Offer","name":"Shrimp","price":"21.95","priceCurrency":"USD"},{"@type":"Offer","name":"Scallop","price":"25.95","priceCurrency":"USD"}]}]},{"@type":"MenuSection","name":"Serious Veggie","url":"https://sweeteethaicypress.com/#serious-veggie","hasMenuItem":[{"@type":"MenuItem","name":"Snow Pea with Tofu","description":"Snow pea, tofu, bell peppers, carrots, and mushroom.","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Secret Garden Vegetables","description":"A mixture of stir-fried vegetables with tofu.","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Eggplant w/ Basil Leaves","description":"Carrot, mushrooms, onion, bell peppers, and basil.","suitableForDiet":["https://schema.org/VegetarianDiet"],"keywords":"Spicy","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Hot Stuff Tofu","description":"Diced tofu stir-fried with chili, onion, mushrooms, and basil.","suitableForDiet":["https://schema.org/VegetarianDiet"],"keywords":"Spicy","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pan Vegetables w/ Basil Leaves","description":"Stir-fried mixed vegetables with spicy sauce.","suitableForDiet":["https://schema.org/VegetarianDiet"],"keywords":"Spicy","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pan Eggplant with Tofu","description":"Stir-fried tofu and eggplant in special sauce.","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pan Spinach in Bean Sauce","description":"Spinach stir-fried with black bean sauce.","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Three Flavored Tofu","description":"Deep-fried tofu, bell peppers, with sweet & sour sauce.","suitableForDiet":["https://schema.org/VegetarianDiet"],"keywords":"Spicy","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Asparagus with Garlic Sauce","description":"Fresh sliced asparagus and carrot bedded on lettuce.","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":{"@type":"Offer","price":"17.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Chinese Broccoli with Shiitake","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":{"@type":"Offer","price":"19.95","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Noodles","url":"https://sweeteethaicypress.com/#noodles","hasMenuItem":[{"@type":"MenuItem","name":"Thai Boat Noodle Soup","description":"Rice noodle broth with sliced beef, beef stew, beef ball, bean sprouts, Chinese broccoli, celery, and green onion.","keywords":"Spicy, Popular","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Tom Yum Goong Noodle Soup","description":"Big flat rice noodle, shrimp, mushrooms, lemongrass, kaffir leaves, chili, galanga, green onion, and cilantro in our Tom Yum Soup.","keywords":"Spicy","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Tom Yum Peanut Noodle Soup","description":"Big flat noodle, chicken, shrimp, barbeque pork, ground pork, green onion, bean sprout, peanuts, and cilantro.","keywords":"Spicy","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pad Thai Chicken and Shrimp","description":"Thai spaghetti with a combination of chicken and shrimp. Noodle, egg, bean curd, bean sprouts, green onion, and chopped peanut. (Beef $18.95)","keywords":"Popular","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Heaven's Noodle","description":"Egg noodle with chicken, carrot, mushrooms, bamboo shoots, onion, and green onion. With our tasty Thai-style gravy.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Boundless Noodle","description":"Flat noodle, Chinese broccoli, and brown gravy.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Crispy Rad Na","description":"Crispy egg noodle with Chinese broccoli and brown gravy.","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"The Valley View Street","description":"Stir-fried flat rice noodle, green onion, egg, and bean sprouts.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Lampang Chow Mein","description":"Egg noodle, bamboo shoots, celery, broccoli, carrots, and bean sprouts.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pad See Iw","description":"Pan-fried rice noodle with Chinese broccoli, egg, and special Thai sauce.","keywords":"Popular","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Hi-Ho Silver","description":"Stir-fried silver noodle with egg, vegetables, onion, green onion, and tomatoes.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Spicy Monsoon Noodles","description":"Pan-fried flat noodle, chili, onion, tomatoes, bell pepper, and basil.","keywords":"Spicy","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Thai-Style Pasta","description":"Spaghetti in a Thai style — chili paste, bell pepper, onion, and basil leaves.","keywords":"Spicy","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Egg Noodle Chapo","description":"BBQ pork, crispy pork, Chinese sausage, bok choy, cilantro, house sauce.","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Kim Ee Noodles","description":"Stir-fried short udon noodles, BBQ pork, green onions, egg, bean sprout.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Panang Curry Pasta","description":"Spaghetti, salmon panang curry, bell peppers.","keywords":"Spicy","offers":{"@type":"Offer","price":"28","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Rice","url":"https://sweeteethaicypress.com/#rice","hasMenuItem":[{"@type":"MenuItem","name":"Peasant's Pleasure","description":"Choice of beef, chicken, or pork stir-fried with jasmine rice, onion, green onions, and egg.","keywords":"Popular","offers":[{"@type":"Offer","name":"Chicken","price":"14.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Spicy Fried Rice","description":"5-alarm fried rice with choice of beef, chicken, tofu, or pork. Chili, garlic, bell pepper, onion, and basil leaves. (Shrimp add $2)","keywords":"Spicy, Popular","offers":[{"@type":"Offer","name":"Chicken","price":"15.95","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"17.95","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Heavenly Combo Fried Rice","description":"Shrimp, chicken, beef, onion, green onion, and egg.","keywords":"Popular","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Green House Fried Rice","description":"Fried rice with egg, tofu, and vegetables.","suitableForDiet":["https://schema.org/VegetarianDiet"],"offers":{"@type":"Offer","price":"14.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Barbeque Pork Fried Rice","description":"Fried rice with barbeque pork, egg, and onion.","offers":{"@type":"Offer","price":"15.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pineapple Fried Rice","description":"Shrimp, chicken, Thai sausage, raisin, green onion, cashew nuts, onion, egg, and pineapple.","keywords":"Popular","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Curry Fried Rice","description":"Fried rice with chicken, shrimp, egg, green bean, tomatoes, onion, and scallions. Spiced with curry powder and cucumber relish.","offers":{"@type":"Offer","price":"18.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Hat Sai Fried Rice — Seafood","description":"Fried rice with scallop, mussels, shrimp, calamari, imitation crab, onion, scallion, and egg.","offers":{"@type":"Offer","price":"27.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Cha-Lay Fried Rice","description":"Crab meat or shrimp. Jasmine rice, onion, scallion, and egg.","offers":[{"@type":"Offer","name":"Shrimp","price":"19","priceCurrency":"USD"},{"@type":"Offer","name":"Crab","price":"23","priceCurrency":"USD"},{"@type":"Offer","name":"Both","price":"25","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Southern Sea Fried Rice","description":"Fried rice with sweet chili paste, green bean, shrimp, and squid.","keywords":"Spicy","offers":{"@type":"Offer","price":"21.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Thai Style Chicken Over Rice","description":"Ground chicken, chili, garlic, basil, and steamed rice. Served with fried egg on top.","keywords":"Spicy","offers":{"@type":"Offer","price":"17.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Hainan Chicken","description":"Steamed boneless chicken slices served over Hainan rice with garlic-ginger sauce. Soup served.","offers":{"@type":"Offer","price":"16.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Plain White Steamed Rice","offers":[{"@type":"Offer","name":"Single","price":"3","priceCurrency":"USD"},{"@type":"Offer","name":"Big","price":"10","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"The Natural — Steamed Brown Rice","offers":{"@type":"Offer","price":"4","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Sticky Rice","offers":{"@type":"Offer","price":"3.50","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Lunch Specials","url":"https://sweeteethaicypress.com/#lunch","hasMenuItem":[{"@type":"MenuItem","name":"Broccoli","description":"Broccoli and carrots stir-fried in oyster sauce.","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"18","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Garlic","description":"Stir-fried with garlic sauce, bedded on lettuce.","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"18","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Hot Stuff","description":"Onions, mushrooms, chili, basil, and carrots stir-fried.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"18","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Hot Stuff Eggplant","description":"Onions, mushrooms, chili, and carrots stir-fried.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"18","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Malay Veggies","description":"Cabbage, mushrooms, bean sprouts, broccoli, celery, bamboo shoots, and carrots.","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"18","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Nutty","description":"Peanut, bell peppers, onions, water chestnuts, and roasted chili.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"18","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"19","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Ginger Semeng","description":"Mushroom, onion, celery, fresh ginger, bell peppers, and carrot.","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"18","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Chow Mein","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"18","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Pad Thai","description":"Rice noodles, green onion, bean sprouts, and egg.","keywords":"Popular","offers":[{"@type":"Offer","name":"Chk/Pork/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"18","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Jade Curry","description":"Zucchini, bell pepper, and bamboo shoots.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chk/Tofu","price":"14","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"16","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"California Curry","description":"Potato and carrot.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chk/Tofu","price":"14","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"16","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Panang Curry","description":"Zucchini and basil.","keywords":"Spicy","offers":[{"@type":"Offer","name":"Chk/Tofu","price":"15","priceCurrency":"USD"},{"@type":"Offer","name":"Beef","price":"16","priceCurrency":"USD"},{"@type":"Offer","name":"Shrimp","price":"17","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Orange Chicken","description":"Crispy chicken in house-made sauce.","keywords":"Spicy","offers":{"@type":"Offer","price":"14","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Charbroiled Chicken","description":"Sliced grilled boneless chicken bedded on lettuce.","offers":{"@type":"Offer","price":"14","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Three Flavored Fish Fillet","description":"Deep-fried fish, bell peppers, carrots, onions, and chili.","keywords":"Spicy","offers":{"@type":"Offer","price":"18","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Seafood w/ Chili Sauce","description":"Seafood delights! Shrimp, mussels, squid, imitation crab, scallop, and chili paste.","keywords":"Spicy","offers":{"@type":"Offer","price":"19.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Grilled Salmon","description":"Grilled salmon served with a choice of lime-garlic or teriyaki sauce.","keywords":"Spicy","offers":{"@type":"Offer","price":"26","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Spicy Chicken or Tofu","description":"Chicken slices flavored with chili paste, onion, and cashew nuts. Tofu option available.","keywords":"Spicy","offers":{"@type":"Offer","price":"15","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Extras","url":"https://sweeteethaicypress.com/#extras","hasMenuItem":[{"@type":"MenuItem","name":"Any Sauce & Dressing","description":"Hot sauce, dipping sauce, peanut sauce, salad dressing (honey mustard or Thai vinaigrette).","offers":[{"@type":"Offer","name":"1 oz","price":"1","priceCurrency":"USD"},{"@type":"Offer","name":"8 oz","price":"7","priceCurrency":"USD"},{"@type":"Offer","name":"16 oz","price":"10","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Shrimp (one each)","offers":{"@type":"Offer","price":"1","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Egg","offers":{"@type":"Offer","price":"2","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Fried Egg","offers":{"@type":"Offer","price":"3","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Chicken / Pork / Tofu","offers":{"@type":"Offer","price":"3","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Noodles","description":"When you order a noodle dish only.","offers":{"@type":"Offer","price":"3","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Beef","offers":{"@type":"Offer","price":"4","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Barbeque Pork","offers":{"@type":"Offer","price":"4","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Pasta","offers":{"@type":"Offer","price":"4","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Vegetables","offers":{"@type":"Offer","price":"4","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Crispy Pork","offers":{"@type":"Offer","price":"5","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Seafood","offers":{"@type":"Offer","price":"8","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Steamed Vegetables","offers":{"@type":"Offer","price":"10","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Sweet Treats","url":"https://sweeteethaicypress.com/#sweet-treats","hasMenuItem":[{"@type":"MenuItem","name":"Ice Cream","description":"Green Tea / Vanilla / Chocolate","offers":{"@type":"Offer","price":"7.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Fried Banana (5) w/ Ice Cream","offers":{"@type":"Offer","price":"13.95","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Fried Banana (6)","description":"Served with powdered sugar.","offers":{"@type":"Offer","price":"8","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Mango w/ Sticky Rice","description":"Fresh mango served alongside sticky rice mixed with sweet coconut milk. (Seasonal)","keywords":"Popular","offers":{"@type":"Offer","price":"10.95","priceCurrency":"USD"}}]},{"@type":"MenuSection","name":"Beverages","url":"https://sweeteethaicypress.com/#beverages","hasMenuItem":[{"@type":"MenuItem","name":"Thai Iced Tea","description":"Non-refillable.","keywords":"Popular","offers":[{"@type":"Offer","name":"Small","price":"4","priceCurrency":"USD"},{"@type":"Offer","name":"Large","price":"7.50","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Thai Iced Coffee","description":"Non-refillable.","keywords":"Popular","offers":[{"@type":"Offer","name":"Small","price":"4","priceCurrency":"USD"},{"@type":"Offer","name":"Large","price":"7.50","priceCurrency":"USD"}]},{"@type":"MenuItem","name":"Fresh Coconut Juice","offers":{"@type":"Offer","price":"7","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Bottomless Fountain","description":"Coke / Diet Coke / Sprite / Orange Soda / Fruit Punch / Lemonade","offers":{"@type":"Offer","price":"4.50","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Iced Green Tea","offers":{"@type":"Offer","price":"4.50","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Lipton Iced Tea","offers":{"@type":"Offer","price":"4.50","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Hot Tea — Jasmine or Green","offers":{"@type":"Offer","price":"4","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Hot Coffee — Regular or Decaf","offers":{"@type":"Offer","price":"4","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Bottled Water","offers":{"@type":"Offer","price":"2.75","priceCurrency":"USD"}},{"@type":"MenuItem","name":"Perrier","offers":{"@type":"Offer","price":"4","priceCurrency":"USD"}}]}]}}
+</script>
+</body>
+</html>
